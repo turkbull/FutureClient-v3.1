@@ -9,7 +9,6 @@
 </p>
 
 > **Cracked by:** 
-  >- OwnedMe (*Professional Future Enjoyer*) 
   >- Tinkoprof (*Was helpful for the natives*)
   >- Shex[LagC0mp] (Was helpful for ida pro analyses)
 
