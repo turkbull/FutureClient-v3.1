@@ -1,7 +1,11 @@
-# FutureWare V3.1 Fatdoll Edition 
+# FutureWare V3.1 Fatdoll Edition XMAS UPDATE
 
 <p align="center">
   <img src="./assets/futurio.svg" alt="Future Client V3.1 Crack Banner" width="500"/>
+</p>
+
+<p align="center">
+  <img src="https://i.imgur.com/ffuW9e1.jpeg" alt="The Best Minecraft Client Fature Client Was Updated XMAS Banner" width="650"/>
 </p>
 
 <p align="center">
@@ -9,8 +13,9 @@
 </p>
 
 > **Cracked by:** 
+  >- OwnedMe (*Holy DRM bomber*)
   >- Tinkoprof (*Was helpful for the natives*)
-  >- Shex[LagC0mp] (Was helpful for ida pro analyses)
+  >- Shex[LagC0mp] (*Was helpful for ida pro analyses*)
 
 
 > **Moral Support:** ZANE (*Certified Emotional Support*)  
@@ -42,8 +47,6 @@
 </p>
 
 # RANDOM BULLSHIT
-
-*Shoutout to ZANE for the emotional support throughout this incredibly difficult journey of doing absolutely nothing. We love you Zane!*
 
 *Also special thanks to Nukiz to his moral support*
 
@@ -125,5 +128,3 @@
 <div align="center">
   <img src="https://github.com/Cooperative-Karaboga/boze-2.0.5-cr4ck/raw/main/assets/turkish_patriots_approved.png" alt="Future Client Crack Showcase" width="600">
 </div>
-
-
